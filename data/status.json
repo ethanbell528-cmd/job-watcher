@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-27T19:56:35Z",
+  "run_time": "2026-11-28T18:57:26Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 18,
-  "open": 14588,
-  "new_today": 114,
-  "removed_today": 205,
+  "days_with_success": 19,
+  "open": 14585,
+  "new_today": 25,
+  "removed_today": 33,
   "sources": [
     {
       "name": "huron",
@@ -17,7 +17,7 @@
     {
       "name": "northern_trust",
       "ok": true,
-      "count": 658,
+      "count": 655,
       "employer": "Northern Trust",
       "ats": "workday",
       "error": null
@@ -49,7 +49,7 @@
     {
       "name": "nissan",
       "ok": true,
-      "count": 352,
+      "count": 355,
       "employer": "Nissan Americas",
       "ats": "workday",
       "error": null
@@ -65,7 +65,7 @@
     {
       "name": "guidehouse",
       "ok": true,
-      "count": 908,
+      "count": 910,
       "employer": "Guidehouse",
       "ats": "workday",
       "error": null
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 222,
+      "count": 221,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -89,7 +89,7 @@
     {
       "name": "pwc",
       "ok": true,
-      "count": 3702,
+      "count": 3712,
       "employer": "PwC",
       "ats": "workday",
       "error": null
@@ -97,7 +97,7 @@
     {
       "name": "rsm",
       "ok": true,
-      "count": 640,
+      "count": 639,
       "employer": "RSM US",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 159,
+      "count": 161,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -137,7 +137,7 @@
     {
       "name": "mastercard",
       "ok": true,
-      "count": 659,
+      "count": 649,
       "employer": "Mastercard",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2052,
+      "count": 2053,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 415,
+      "count": 410,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
@@ -225,7 +225,7 @@
     {
       "name": "servicenow",
       "ok": true,
-      "count": 969,
+      "count": 968,
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
       "error": null
