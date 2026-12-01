@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-11-29T19:14:15Z",
+  "run_time": "2026-12-01T00:05:10Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 20,
-  "open": 14416,
-  "new_today": 7,
-  "removed_today": 177,
+  "days_with_success": 21,
+  "open": 14247,
+  "new_today": 286,
+  "removed_today": 530,
   "sources": [
     {
       "name": "huron",
       "ok": true,
-      "count": 270,
+      "count": 268,
       "employer": "Huron Consulting Group",
       "ats": "workday",
       "error": null
@@ -17,7 +17,7 @@
     {
       "name": "northern_trust",
       "ok": true,
-      "count": 606,
+      "count": 615,
       "employer": "Northern Trust",
       "ats": "workday",
       "error": null
@@ -33,7 +33,7 @@
     {
       "name": "morningstar",
       "ok": true,
-      "count": 177,
+      "count": 176,
       "employer": "Morningstar",
       "ats": "workday",
       "error": null
@@ -41,7 +41,7 @@
     {
       "name": "alliancebernstein",
       "ok": true,
-      "count": 89,
+      "count": 93,
       "employer": "AllianceBernstein",
       "ats": "workday",
       "error": null
@@ -49,7 +49,7 @@
     {
       "name": "nissan",
       "ok": true,
-      "count": 351,
+      "count": 352,
       "employer": "Nissan Americas",
       "ats": "workday",
       "error": null
@@ -57,7 +57,7 @@
     {
       "name": "bridgestone",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "employer": "Bridgestone Americas",
       "ats": "workday",
       "error": null
@@ -65,7 +65,7 @@
     {
       "name": "guidehouse",
       "ok": true,
-      "count": 877,
+      "count": 865,
       "employer": "Guidehouse",
       "ats": "workday",
       "error": null
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 218,
+      "count": 217,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -81,7 +81,7 @@
     {
       "name": "protiviti",
       "ok": true,
-      "count": 152,
+      "count": 153,
       "employer": "Protiviti",
       "ats": "workday",
       "error": null
@@ -89,7 +89,7 @@
     {
       "name": "pwc",
       "ok": true,
-      "count": 3686,
+      "count": 3680,
       "employer": "PwC",
       "ats": "workday",
       "error": null
@@ -97,7 +97,7 @@
     {
       "name": "rsm",
       "ok": true,
-      "count": 639,
+      "count": 627,
       "employer": "RSM US",
       "ats": "workday",
       "error": null
@@ -113,7 +113,7 @@
     {
       "name": "baker_tilly",
       "ok": true,
-      "count": 588,
+      "count": 576,
       "employer": "Baker Tilly",
       "ats": "workday",
       "error": null
@@ -121,7 +121,7 @@
     {
       "name": "ankura",
       "ok": true,
-      "count": 92,
+      "count": 93,
       "employer": "Ankura Consulting Group",
       "ats": "workday",
       "error": null
@@ -129,7 +129,7 @@
     {
       "name": "gartner",
       "ok": true,
-      "count": 797,
+      "count": 798,
       "employer": "Gartner",
       "ats": "workday",
       "error": null
@@ -137,7 +137,7 @@
     {
       "name": "mastercard",
       "ok": true,
-      "count": 621,
+      "count": 511,
       "employer": "Mastercard",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2053,
+      "count": 2021,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -153,7 +153,7 @@
     {
       "name": "capco",
       "ok": true,
-      "count": 712,
+      "count": 722,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -177,7 +177,7 @@
     {
       "name": "aprio",
       "ok": true,
-      "count": 182,
+      "count": 176,
       "employer": "Aprio",
       "ats": "lever",
       "error": null
@@ -193,7 +193,7 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 305,
+      "count": 299,
       "employer": "Palantir Technologies",
       "ats": "lever",
       "error": null
@@ -201,7 +201,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 183,
+      "count": 182,
       "employer": "Ramp",
       "ats": "ashby",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 410,
+      "count": 417,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
@@ -225,7 +225,7 @@
     {
       "name": "servicenow",
       "ok": true,
-      "count": 968,
+      "count": 965,
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
       "error": null
