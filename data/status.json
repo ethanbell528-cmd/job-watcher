@@ -1,159 +1,159 @@
 {
-  "run_time": "2026-12-01T00:05:10Z",
+  "run_time": "2026-12-02T09:00:21Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 21,
-  "open": 14247,
-  "new_today": 286,
-  "removed_today": 530,
+  "days_with_success": 22,
+  "open": 14220,
+  "new_today": 65,
+  "removed_today": 98,
   "sources": [
     {
       "name": "huron",
-      "ok": true,
-      "count": 268,
+      "ok": false,
+      "count": 0,
       "employer": "Huron Consulting Group",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='huron.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/huron/huroncareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "northern_trust",
-      "ok": true,
-      "count": 615,
+      "ok": false,
+      "count": 0,
       "employer": "Northern Trust",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='ntrs.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ntrs/northerntrust/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "cme_group",
       "ok": true,
-      "count": 75,
+      "count": 71,
       "employer": "CME Group",
       "ats": "workday",
       "error": null
     },
     {
       "name": "morningstar",
-      "ok": true,
-      "count": 176,
+      "ok": false,
+      "count": 0,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "alliancebernstein",
-      "ok": true,
-      "count": 93,
+      "ok": false,
+      "count": 0,
       "employer": "AllianceBernstein",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='abglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abglobal/alliancebernsteincareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "nissan",
-      "ok": true,
-      "count": 352,
+      "ok": false,
+      "count": 0,
       "employer": "Nissan Americas",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='alliance.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/alliance/nissanjobs/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "bridgestone",
       "ok": true,
-      "count": 19,
+      "count": 21,
       "employer": "Bridgestone Americas",
       "ats": "workday",
       "error": null
     },
     {
       "name": "guidehouse",
-      "ok": true,
-      "count": 865,
+      "ok": false,
+      "count": 0,
       "employer": "Guidehouse",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='guidehouse.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/guidehouse/External/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "fti_consulting",
-      "ok": true,
-      "count": 217,
+      "ok": false,
+      "count": 0,
       "employer": "FTI Consulting",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='fticonsulting.wd108.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/fticonsulting/FTIConsultingCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "protiviti",
-      "ok": true,
-      "count": 153,
+      "ok": false,
+      "count": 0,
       "employer": "Protiviti",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='roberthalf.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/roberthalf/ProtivitiNA/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "pwc",
-      "ok": true,
-      "count": 3680,
+      "ok": false,
+      "count": 0,
       "employer": "PwC",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Experienced_Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "rsm",
-      "ok": true,
-      "count": 627,
+      "ok": false,
+      "count": 0,
       "employer": "RSM US",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='rsm.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rsm/RSMCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "crowe",
-      "ok": true,
-      "count": 152,
+      "ok": false,
+      "count": 0,
       "employer": "Crowe",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='crowe.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/crowe/External_Careers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "baker_tilly",
-      "ok": true,
-      "count": 576,
+      "ok": false,
+      "count": 0,
       "employer": "Baker Tilly",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='bakertilly.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bakertilly/BTCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "ankura",
-      "ok": true,
-      "count": 93,
+      "ok": false,
+      "count": 0,
       "employer": "Ankura Consulting Group",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='ankura.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ankura/Ankura/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "gartner",
-      "ok": true,
-      "count": 798,
+      "ok": false,
+      "count": 0,
       "employer": "Gartner",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='gartner.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/gartner/EXT/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "mastercard",
-      "ok": true,
-      "count": 511,
+      "ok": false,
+      "count": 0,
       "employer": "Mastercard",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='mastercard.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mastercard/CorporateCareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "capital_one",
-      "ok": true,
-      "count": 2021,
+      "ok": false,
+      "count": 0,
       "employer": "Capital One",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='capitalone.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/capitalone/Capital_One/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "capco",
       "ok": true,
-      "count": 722,
+      "count": 712,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -169,7 +169,7 @@
     {
       "name": "spaulding_ridge",
       "ok": true,
-      "count": 36,
+      "count": 34,
       "employer": "Spaulding Ridge",
       "ats": "greenhouse",
       "error": null
@@ -193,7 +193,7 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 299,
+      "count": 302,
       "employer": "Palantir Technologies",
       "ats": "lever",
       "error": null
@@ -201,7 +201,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 182,
+      "count": 181,
       "employer": "Ramp",
       "ats": "ashby",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 417,
+      "count": 415,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
@@ -225,7 +225,7 @@
     {
       "name": "servicenow",
       "ok": true,
-      "count": 965,
+      "count": 952,
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
       "error": null
