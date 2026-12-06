@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T19:14:56Z",
+  "run_time": "2026-12-06T19:16:49Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 25,
-  "open": 14227,
-  "new_today": 233,
-  "removed_today": 238,
+  "days_with_success": 26,
+  "open": 14217,
+  "new_today": 3,
+  "removed_today": 15,
   "sources": [
     {
       "name": "huron",
@@ -32,11 +32,11 @@
     },
     {
       "name": "morningstar",
-      "ok": true,
-      "count": 162,
+      "ok": false,
+      "count": 0,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "alliancebernstein",
@@ -56,11 +56,11 @@
     },
     {
       "name": "bridgestone",
-      "ok": true,
-      "count": 26,
+      "ok": false,
+      "count": 0,
       "employer": "Bridgestone Americas",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='bridgestone.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bridgestone/External/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "guidehouse",
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 217,
+      "count": 216,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 161,
+      "count": 159,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2037,
+      "count": 2034,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -153,7 +153,7 @@
     {
       "name": "capco",
       "ok": true,
-      "count": 707,
+      "count": 708,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 426,
+      "count": 421,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
