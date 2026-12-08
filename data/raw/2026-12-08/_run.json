@@ -1,5 +1,5 @@
 {
-  "run_time": "2026-12-08T00:30:49Z",
+  "run_time": "2026-12-08T22:23:53Z",
   "sources": [
     {
       "name": "huron",
@@ -21,25 +21,25 @@
       "name": "cme_group",
       "employer": "CME Group",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RetryError: HTTPSConnectionPool(host='cmegroup.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cmegroup/cme_careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "ok": true,
+      "count": 63,
+      "error": null
     },
     {
       "name": "morningstar",
       "employer": "Morningstar",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "ok": true,
+      "count": 149,
+      "error": null
     },
     {
       "name": "alliancebernstein",
       "employer": "AllianceBernstein",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RetryError: HTTPSConnectionPool(host='abglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abglobal/alliancebernsteincareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "ok": true,
+      "count": 92,
+      "error": null
     },
     {
       "name": "nissan",
@@ -53,9 +53,9 @@
       "name": "bridgestone",
       "employer": "Bridgestone Americas",
       "ats": "workday",
-      "ok": false,
-      "count": 0,
-      "error": "RetryError: HTTPSConnectionPool(host='bridgestone.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bridgestone/External/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "ok": true,
+      "count": 27,
+      "error": null
     },
     {
       "name": "guidehouse",
@@ -70,7 +70,7 @@
       "employer": "FTI Consulting",
       "ats": "workday",
       "ok": true,
-      "count": 215,
+      "count": 214,
       "error": null
     },
     {
@@ -102,7 +102,7 @@
       "employer": "Crowe",
       "ats": "workday",
       "ok": true,
-      "count": 163,
+      "count": 157,
       "error": null
     },
     {
@@ -142,7 +142,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 2034,
+      "count": 2055,
       "error": null
     },
     {
@@ -150,7 +150,7 @@
       "employer": "Capco",
       "ats": "greenhouse",
       "ok": true,
-      "count": 709,
+      "count": 705,
       "error": null
     },
     {
@@ -166,7 +166,7 @@
       "employer": "Spaulding Ridge",
       "ats": "greenhouse",
       "ok": true,
-      "count": 33,
+      "count": 35,
       "error": null
     },
     {
@@ -174,7 +174,7 @@
       "employer": "Aprio",
       "ats": "lever",
       "ok": true,
-      "count": 174,
+      "count": 173,
       "error": null
     },
     {
@@ -190,7 +190,7 @@
       "employer": "Palantir Technologies",
       "ats": "lever",
       "ok": true,
-      "count": 302,
+      "count": 307,
       "error": null
     },
     {
@@ -214,7 +214,7 @@
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 422,
+      "count": 423,
       "error": null
     },
     {
