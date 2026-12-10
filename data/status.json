@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-08T22:23:53Z",
+  "run_time": "2026-12-10T01:30:19Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 27,
-  "open": 14219,
-  "new_today": 230,
-  "removed_today": 248,
+  "days_with_success": 28,
+  "open": 13326,
+  "new_today": 137,
+  "removed_today": 1051,
   "sources": [
     {
       "name": "huron",
@@ -25,7 +25,7 @@
     {
       "name": "cme_group",
       "ok": true,
-      "count": 63,
+      "count": 60,
       "employer": "CME Group",
       "ats": "workday",
       "error": null
@@ -33,18 +33,18 @@
     {
       "name": "morningstar",
       "ok": true,
-      "count": 149,
+      "count": 146,
       "employer": "Morningstar",
       "ats": "workday",
       "error": null
     },
     {
       "name": "alliancebernstein",
-      "ok": true,
-      "count": 92,
+      "ok": false,
+      "count": 0,
       "employer": "AllianceBernstein",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='abglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abglobal/alliancebernsteincareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "nissan",
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 214,
+      "count": 218,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 157,
+      "count": 158,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2055,
+      "count": 2088,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -153,7 +153,7 @@
     {
       "name": "capco",
       "ok": true,
-      "count": 705,
+      "count": 703,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -177,7 +177,7 @@
     {
       "name": "aprio",
       "ok": true,
-      "count": 173,
+      "count": 172,
       "employer": "Aprio",
       "ats": "lever",
       "error": null
@@ -193,7 +193,7 @@
     {
       "name": "palantir",
       "ok": true,
-      "count": 307,
+      "count": 309,
       "employer": "Palantir Technologies",
       "ats": "lever",
       "error": null
@@ -201,7 +201,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 185,
+      "count": 188,
       "employer": "Ramp",
       "ats": "ashby",
       "error": null
@@ -217,18 +217,18 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 423,
+      "count": 429,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
     },
     {
       "name": "servicenow",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 2,
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
-      "error": "FetchError: board returned no postings"
+      "error": null
     }
   ]
 }
