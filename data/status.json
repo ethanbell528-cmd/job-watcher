@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-10T01:30:19Z",
+  "run_time": "2026-12-11T04:23:59Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 28,
-  "open": 13326,
-  "new_today": 137,
-  "removed_today": 1051,
+  "days_with_success": 29,
+  "open": 13323,
+  "new_today": 106,
+  "removed_today": 122,
   "sources": [
     {
       "name": "huron",
@@ -24,27 +24,27 @@
     },
     {
       "name": "cme_group",
-      "ok": true,
-      "count": 60,
+      "ok": false,
+      "count": 0,
       "employer": "CME Group",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='cmegroup.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cmegroup/cme_careers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "morningstar",
-      "ok": true,
-      "count": 146,
+      "ok": false,
+      "count": 0,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "alliancebernstein",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 94,
       "employer": "AllianceBernstein",
       "ats": "workday",
-      "error": "RetryError: HTTPSConnectionPool(host='abglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abglobal/alliancebernsteincareers/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "error": null
     },
     {
       "name": "nissan",
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 218,
+      "count": 222,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 158,
+      "count": 161,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2088,
+      "count": 2079,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -153,7 +153,7 @@
     {
       "name": "capco",
       "ok": true,
-      "count": 703,
+      "count": 697,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -161,7 +161,7 @@
     {
       "name": "charles_river_associates",
       "ok": true,
-      "count": 95,
+      "count": 93,
       "employer": "Charles River Associates",
       "ats": "greenhouse",
       "error": null
@@ -177,7 +177,7 @@
     {
       "name": "aprio",
       "ok": true,
-      "count": 172,
+      "count": 179,
       "employer": "Aprio",
       "ats": "lever",
       "error": null
@@ -185,7 +185,7 @@
     {
       "name": "kobie",
       "ok": true,
-      "count": 30,
+      "count": 29,
       "employer": "Kobie Marketing",
       "ats": "lever",
       "error": null
@@ -201,7 +201,7 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 188,
+      "count": 185,
       "employer": "Ramp",
       "ats": "ashby",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 429,
+      "count": 431,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
