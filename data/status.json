@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-11T04:23:59Z",
+  "run_time": "2026-12-12T04:11:15Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 29,
-  "open": 13323,
-  "new_today": 106,
-  "removed_today": 122,
+  "days_with_success": 30,
+  "open": 13311,
+  "new_today": 90,
+  "removed_today": 108,
   "sources": [
     {
       "name": "huron",
@@ -24,11 +24,11 @@
     },
     {
       "name": "cme_group",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 59,
       "employer": "CME Group",
       "ats": "workday",
-      "error": "RetryError: HTTPSConnectionPool(host='cmegroup.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cmegroup/cme_careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "error": null
     },
     {
       "name": "morningstar",
@@ -41,7 +41,7 @@
     {
       "name": "alliancebernstein",
       "ok": true,
-      "count": 94,
+      "count": 95,
       "employer": "AllianceBernstein",
       "ats": "workday",
       "error": null
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 222,
+      "count": 227,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 161,
+      "count": 162,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2079,
+      "count": 2080,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -153,7 +153,7 @@
     {
       "name": "capco",
       "ok": true,
-      "count": 697,
+      "count": 698,
       "employer": "Capco",
       "ats": "greenhouse",
       "error": null
@@ -161,7 +161,7 @@
     {
       "name": "charles_river_associates",
       "ok": true,
-      "count": 93,
+      "count": 92,
       "employer": "Charles River Associates",
       "ats": "greenhouse",
       "error": null
@@ -169,7 +169,7 @@
     {
       "name": "spaulding_ridge",
       "ok": true,
-      "count": 35,
+      "count": 36,
       "employer": "Spaulding Ridge",
       "ats": "greenhouse",
       "error": null
@@ -185,7 +185,7 @@
     {
       "name": "kobie",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "employer": "Kobie Marketing",
       "ats": "lever",
       "error": null
@@ -209,7 +209,7 @@
     {
       "name": "dlc",
       "ok": true,
-      "count": 36,
+      "count": 35,
       "employer": "DLC (Accounting & Finance Consulting)",
       "ats": "ashby",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 431,
+      "count": 413,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
