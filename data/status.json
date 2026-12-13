@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T04:11:15Z",
+  "run_time": "2026-12-13T02:53:22Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 30,
-  "open": 13311,
-  "new_today": 90,
-  "removed_today": 108,
+  "days_with_success": 31,
+  "open": 13307,
+  "new_today": 8,
+  "removed_today": 14,
   "sources": [
     {
       "name": "huron",
@@ -32,19 +32,19 @@
     },
     {
       "name": "morningstar",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 148,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "error": null
     },
     {
       "name": "alliancebernstein",
-      "ok": true,
-      "count": 95,
+      "ok": false,
+      "count": 0,
       "employer": "AllianceBernstein",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='abglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abglobal/alliancebernsteincareers/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "nissan",
@@ -73,7 +73,7 @@
     {
       "name": "fti_consulting",
       "ok": true,
-      "count": 227,
+      "count": 226,
       "employer": "FTI Consulting",
       "ats": "workday",
       "error": null
@@ -105,7 +105,7 @@
     {
       "name": "crowe",
       "ok": true,
-      "count": 162,
+      "count": 161,
       "employer": "Crowe",
       "ats": "workday",
       "error": null
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 2080,
+      "count": 2077,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 413,
+      "count": 412,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
