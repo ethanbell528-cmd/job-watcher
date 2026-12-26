@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-25T17:44:33Z",
+  "run_time": "2026-12-26T16:51:37Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 43,
-  "open": 13140,
-  "new_today": 7,
-  "removed_today": 26,
+  "days_with_success": 44,
+  "open": 13137,
+  "new_today": 1,
+  "removed_today": 4,
   "sources": [
     {
       "name": "huron",
@@ -32,11 +32,11 @@
     },
     {
       "name": "morningstar",
-      "ok": true,
-      "count": 139,
+      "ok": false,
+      "count": 0,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": null
+      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
     },
     {
       "name": "alliancebernstein",
@@ -145,7 +145,7 @@
     {
       "name": "capital_one",
       "ok": true,
-      "count": 1976,
+      "count": 1974,
       "employer": "Capital One",
       "ats": "workday",
       "error": null
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 424,
+      "count": 423,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
