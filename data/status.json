@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T16:51:37Z",
+  "run_time": "2026-12-27T17:22:50Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 44,
-  "open": 13137,
-  "new_today": 1,
-  "removed_today": 4,
+  "days_with_success": 45,
+  "open": 13145,
+  "new_today": 11,
+  "removed_today": 3,
   "sources": [
     {
       "name": "huron",
@@ -24,19 +24,19 @@
     },
     {
       "name": "cme_group",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 60,
       "employer": "CME Group",
       "ats": "workday",
-      "error": "RetryError: HTTPSConnectionPool(host='cmegroup.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cmegroup/cme_careers/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "error": null
     },
     {
       "name": "morningstar",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 139,
       "employer": "Morningstar",
       "ats": "workday",
-      "error": "RetryError: HTTPSConnectionPool(host='morningstar.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/morningstar/Morningstar/jobs (Caused by ResponseError('too many 429 error responses'))"
+      "error": null
     },
     {
       "name": "alliancebernstein",
@@ -217,7 +217,7 @@
     {
       "name": "nielseniq",
       "ok": true,
-      "count": 423,
+      "count": 425,
       "employer": "NielsenIQ",
       "ats": "smartrecruiters",
       "error": null
